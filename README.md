@@ -9,7 +9,7 @@
     </defs>
     <rect x="10" y="10" width="780" height="88" rx="14" fill="#0D1117" stroke="url(#cyanPulse)" stroke-width="2" />
     <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="30" font-weight="700" letter-spacing="1">
-      Carolina
+      Carolina Petrovici
     </text>
     <text x="50%" y="73%" dominant-baseline="middle" text-anchor="middle" fill="#00E5FF" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" letter-spacing="2">
       WEB DEVELOPER • UI &amp; FRONT-END • MALINADEV.COM
