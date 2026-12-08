@@ -53,8 +53,8 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=USERNAMEUL_TAU&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAMEUL_TAU&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=carolina1pc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolina1pc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" />
 </div>
 
 <!--
