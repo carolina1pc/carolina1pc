@@ -50,13 +50,13 @@
 <table>
   <tr>
     <td width="110" align="center">
-      <a href="LINK_VERIFICARE_CREDLY" target="_blank">
+      <a href="https://www.credly.com/badges/32e45141-1b32-46a9-9ea4-4f5dda1f3b98/public_url" target="_blank">
         <img src="./it-specialist-javascript.png" width="90" alt="IT Specialist - JavaScript Badge" />
       </a>
     </td>
     <td>
       <strong>IT Specialist – JavaScript</strong><br />
-      Issued by Certiport • <a href="LINK_VERIFICARE_CREDLY" target="_blank">Verify on Credly</a>
+      Issued by Certiport • <a href="https://www.credly.com/badges/32e45141-1b32-46a9-9ea4-4f5dda1f3b98/public_url" target="_blank">Verify on Credly</a>
     </td>
   </tr>
 </table>
