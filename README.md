@@ -38,6 +38,7 @@
 ### What I Do
 
 - Build web interfaces and applications with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS**.
+- Certified **IT Specialist in JavaScript** (Certiport).
 - Work across full-stack flows and data with **Prisma**, **PostgreSQL / Supabase**, **Zustand**, and **Stripe**.
 - Focus on visual direction, custom CSS animations, and clean UI component structure.
 - Share UI notes and dev posts on [malinadev.com](https://malinadev.com) and `@malinadevofficial`.
