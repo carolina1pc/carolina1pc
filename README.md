@@ -51,7 +51,7 @@
   <tr>
     <td width="110" align="center">
       <a href="LINK_VERIFICARE_CREDLY" target="_blank">
-        <img src="LINK_IMAGINE_INSIGNA_CREDLY" width="90" alt="IT Specialist - JavaScript Badge" />
+        <img src="./it-specialist-javascript.png" width="90" alt="IT Specialist - JavaScript Badge" />
       </a>
     </td>
     <td>
